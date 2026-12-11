@@ -1,5 +1,11 @@
 # Detroit VCLog Tool
 
+## Moved into Detroit
+
+This repository's code and history are now in the Detroit repository,
+under [`plugins/detroit-vclog`](https://github.com/detroit/detroit/tree/master/plugins/detroit-vclog). Its release tags there are named `detroit-vclog-VERSION`.
+This repository is archived.
+
 [Website](http://rubyworks.github.com/detroit-vclog) /
 [Report Issue](http://github.com/rubyworks/detroit-vclog/issues) /
 [Repository](http://github.com/rubyworks/detroit-vclog)
